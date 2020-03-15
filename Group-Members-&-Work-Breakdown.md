@@ -7,5 +7,5 @@
 * Vincent Tsui
   * Another Cheerleader
 
-* Nic Kreuger
+* Nic Kruger
   * Also a Cheerleader
