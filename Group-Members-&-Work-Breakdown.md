@@ -5,7 +5,7 @@
   * Thanos
 
 * Vincent Tsui
-  * Another Cheerleader
+  * CSS
 
 * Nic Kruger
   * Also a Cheerleader
