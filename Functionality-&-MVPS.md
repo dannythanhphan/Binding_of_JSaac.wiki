@@ -2,6 +2,8 @@
 
 * Upon starting a level, a dungeon will be generated based on the level of dungeon the players are on. 
   * The maps and monsters will be designed to match the difficulty of the level of dungeon the players are on.
+## Maps
+## Monsters
 
 # Characters
 
