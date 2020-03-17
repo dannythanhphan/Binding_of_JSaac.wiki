@@ -6,6 +6,8 @@ Inside the game, the player and their partner are placed in a room in the first 
 
 Each character starts off with 100 hit points (HP). Once they take more than 100 points of damage, their character dies and they must make a new character. Characters take damage if they get hit by a monster or run into a floor trap. Characters have two types of attacks: melee attacks and ranged projectile attacks. If a character kills a monster, they gain experience points. Once they accumulate enough experience points, they gain a level, which refills their HP, and they gain stat points to allocate to their character. Users can improve their character's max HP, defense, melee attack damage, ranged attack damage, or movement speed.
 
+There is no "winning" the game. As players advance further into the dungeon, monsters progressively get harder. If they leave the game, their progress is saved to their account, and they can rejoin their dungeon at a later time.
+
 
 
 
