@@ -1,3 +1,7 @@
+# Users
+* Users may sign in to retrieve their saved progress.
+* On signing out, users may save the current progress of the dungeon.
+
 # Dungeons
 
 * Upon starting a level, a dungeon will be generated based on the level of dungeon the players are on. 
